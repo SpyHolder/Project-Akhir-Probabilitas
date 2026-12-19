@@ -1,0 +1,58 @@
+# === Python & Bytecode ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Virtual Environments ===
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# === Jupyter Notebook ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# === Streamlit Secrets (config.toml tetap disertakan) ===
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# === Environment & Credentials ===
+.env
+.env.*
+!.env.example
+
+# === Caches, Tests & Logs ===
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# === Temporary Office / Document Lock Files ===
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# === OS & Editor / IDE ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

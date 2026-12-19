@@ -1,0 +1,29 @@
+# === Jupyter Notebook Checkpoints ===
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# === Python Cache & Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# === Temporary Office Lock & Backup Files ===
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# === Environment & Logs ===
+.env
+*.log
+
+# === OS & IDE ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
